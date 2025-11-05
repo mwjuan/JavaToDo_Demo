@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/todo?useSSL=false&serverTimezone=UTC
+    username: root
+    password: shgbit
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+      show-sql: true
+    open-in-view: true
+
+jwt:
+  expire: 12
+  secret: 9bb3c8c4a6f74736a17dd96236e1ca7e
+
+
+
+
